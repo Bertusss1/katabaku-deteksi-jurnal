@@ -1,0 +1,24 @@
+*.pt
+Dataset/
+__pycache__/
+.ipynb_checkpoints/
+figures/
+figures_v2/
+figures_eda/
+run_v4.py
+check_v4.py
+*.bak_*
+run_v5.py
+Csv/thr_cache/
+
+# v7: cache korpus, skor per run, studi Optuna
+Csv/v7/cache/
+Csv/v7/scores/
+Csv/v7/optuna_v7.db
+
+# log eksekusi lokal dan umpan balik penguji (tidak dipublikasikan)
+logs/
+Csv/gold_feedback.csv
+
+# notebook lama memuat email pribadi di sel konfigurasi; dihapus dari repo publik
+Project_Deteksi_Jurnal.ipynb
